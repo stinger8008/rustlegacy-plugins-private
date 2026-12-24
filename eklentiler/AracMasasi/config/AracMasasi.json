@@ -1,0 +1,52 @@
+{
+  "TableCost": {
+    "Wood": 200,
+    "Metal Fragments": 100
+  },
+  "TableCraftSeconds": 30,
+  "TableNeedsWorkbench": true,
+  "TableModel": "models/vworkbench/vehicle_workbench.vmdl",
+  "TableIcon": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/vworkbench/vehicle_workbench.png",
+  "KeyIcon": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/vworkbench/vehicle_key.png",
+  "ReachMeters": 4,
+  "Vehicles": [
+    {
+      "Vehicle": "Motorbike",
+      "Title": "Motorbike",
+      "Icon": "two_wheeler",
+      "Cost": {
+        "Metal Fragments": 300,
+        "Low Quality Metal": 5,
+        "Low Grade Fuel": 50
+      },
+      "BuildSeconds": 30,
+      "Model": "rust.motorbikea"
+    },
+    {
+      "Vehicle": "Catamount",
+      "Title": "Catamount",
+      "Icon": "directions_car",
+      "Cost": {
+        "Metal Fragments": 600,
+        "Low Quality Metal": 10,
+        "Low Grade Fuel": 100
+      },
+      "BuildSeconds": 60,
+      "Model": "models/legacy/catamount/catamount_body.vmdl"
+    }
+  ],
+  "StartFuel": 10,
+  "LockOnSpawn": true,
+  "KeyCopyCost": {
+    "Metal Fragments": 25
+  },
+  "LockpickCost": {
+    "Metal Fragments": 20,
+    "Cloth": 5
+  },
+  "LockpickCraftSeconds": 10,
+  "PickSeconds": 8,
+  "PickChance": 0.35,
+  "OwnTablePlacing": true,
+  "SpawnMaxMeters": 20.0
+}

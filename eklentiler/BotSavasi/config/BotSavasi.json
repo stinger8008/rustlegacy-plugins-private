@@ -1,0 +1,99 @@
+{
+  "PerTeam": 5,
+  "Distance": 80,
+  "Spacing": 4,
+  "StartDelay": 5,
+  "Health": 150,
+  "Accuracy": 0.3,
+  "Ammo": 250,
+  "TeamColors": false,
+  "RedDye": "#6e1812",
+  "BlueDye": "#163a70",
+  "NoZombiesMeters": 90,
+  "Guns": [
+    {
+      "Item": "M4",
+      "Weight": 3
+    },
+    {
+      "Item": "MP5A4",
+      "Weight": 3
+    },
+    {
+      "Item": "Bolt Action Rifle",
+      "Weight": 1
+    },
+    {
+      "Item": "Shotgun",
+      "Weight": 1
+    },
+    {
+      "Item": "P250",
+      "Weight": 1
+    },
+    {
+      "Item": "9mm Pistol",
+      "Weight": 1
+    }
+  ],
+  "Helmets": [
+    {
+      "Item": "Kevlar Helmet",
+      "Weight": 3
+    },
+    {
+      "Item": "Leather Helmet",
+      "Weight": 3
+    },
+    {
+      "Item": "Cloth Helmet",
+      "Weight": 1
+    },
+    {
+      "Item": "",
+      "Weight": 2
+    }
+  ],
+  "Vests": [
+    {
+      "Item": "Kevlar Vest",
+      "Weight": 3
+    },
+    {
+      "Item": "Leather Vest",
+      "Weight": 3
+    },
+    {
+      "Item": "Cloth Vest",
+      "Weight": 1
+    }
+  ],
+  "Pants": [
+    {
+      "Item": "Kevlar Pants",
+      "Weight": 3
+    },
+    {
+      "Item": "Leather Pants",
+      "Weight": 3
+    },
+    {
+      "Item": "Cloth Pants",
+      "Weight": 1
+    }
+  ],
+  "Boots": [
+    {
+      "Item": "Kevlar Boots",
+      "Weight": 3
+    },
+    {
+      "Item": "Leather Boots",
+      "Weight": 3
+    },
+    {
+      "Item": "Cloth Boots",
+      "Weight": 1
+    }
+  ]
+}

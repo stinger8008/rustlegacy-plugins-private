@@ -1,0 +1,192 @@
+{
+  "Cars": 28,
+  "CarSpacing": 90,
+  "CrateChance": 0.35,
+  "CrateMinutes": 30,
+  "CrateSlots": 8,
+  "CrateMaxItems": 2,
+  "CrateAmount": 0.5,
+  "BuildingNoBuild": 10,
+  "CarNoBuild": 8,
+  "MaxSlope": 16,
+  "Models": [
+    {
+      "Id": "ev",
+      "English": "House",
+      "Turkish": "Ev",
+      "Models": [
+        "models/gmprop/ev.vmdl"
+      ],
+      "Length": 16,
+      "Width": 33,
+      "Car": false,
+      "Weight": 0
+    },
+    {
+      "Id": "apartman",
+      "English": "Apartment block (5 floors)",
+      "Turkish": "Apartman (5 kat)",
+      "Models": [
+        "models/gmprop/apartman_1510.vmdl"
+      ],
+      "Length": 67.1,
+      "Width": 17.1,
+      "Car": false,
+      "Weight": 0
+    },
+    {
+      "Id": "blok",
+      "English": "Tower block (green)",
+      "Turkish": "Yüksek blok (yeşil)",
+      "Models": [
+        "models/gmprop/apartman_p49.vmdl"
+      ],
+      "Length": 53.4,
+      "Width": 17.5,
+      "Car": false,
+      "Weight": 0
+    },
+    {
+      "Id": "blok2",
+      "English": "Tower block (blue)",
+      "Turkish": "Yüksek blok (mavi)",
+      "Models": [
+        "models/gmprop/apartman_p49_2.vmdl"
+      ],
+      "Length": 53.4,
+      "Width": 17.5,
+      "Car": false,
+      "Weight": 0
+    },
+    {
+      "Id": "kamaz",
+      "English": "Kamaz truck",
+      "Turkish": "Kamaz kamyon",
+      "Models": [
+        "models/gmprop/kamaz.vmdl",
+        "models/gmprop/kamaz_2.vmdl",
+        "models/gmprop/kamaz_3.vmdl"
+      ],
+      "Length": 9.4,
+      "Width": 3.2,
+      "Car": true,
+      "Weight": 0.6
+    },
+    {
+      "Id": "lada",
+      "English": "Lada wreck",
+      "Turkish": "Lada enkazı",
+      "Models": [
+        "models/gmprop/lada.vmdl",
+        "models/gmprop/lada_2.vmdl",
+        "models/gmprop/lada_3.vmdl"
+      ],
+      "Length": 4.9,
+      "Width": 2,
+      "Car": true,
+      "Weight": 1.2
+    },
+    {
+      "Id": "sedan",
+      "English": "Rusty sedan",
+      "Turkish": "Paslı sedan",
+      "Models": [
+        "models/gmprop/sedan.vmdl"
+      ],
+      "Length": 4.7,
+      "Width": 2.1,
+      "Car": true,
+      "Weight": 1
+    },
+    {
+      "Id": "yanik",
+      "English": "Burnt car",
+      "Turkish": "Yanık araba",
+      "Models": [
+        "models/gmprop/araba_b.vmdl"
+      ],
+      "Length": 5.9,
+      "Width": 3.9,
+      "Car": true,
+      "Weight": 0.8
+    }
+  ],
+  "Crates": {
+    "models/legacy/boxloot/boxloot.vmdl": [
+      {
+        "Item": "Wood",
+        "Min": 30,
+        "Max": 100,
+        "Chance": 0.6
+      },
+      {
+        "Item": "Metal Fragments",
+        "Min": 15,
+        "Max": 60,
+        "Chance": 0.6
+      },
+      {
+        "Item": "Cloth",
+        "Min": 5,
+        "Max": 15,
+        "Chance": 0.5
+      },
+      {
+        "Item": "Leather",
+        "Min": 3,
+        "Max": 10,
+        "Chance": 0.7
+      },
+      {
+        "Item": "Low Grade Fuel",
+        "Min": 5,
+        "Max": 20,
+        "Chance": 0.6
+      },
+      {
+        "Item": "Low Quality Metal",
+        "Min": 2,
+        "Max": 8,
+        "Chance": 0.25
+      },
+      {
+        "Item": "Can of Beans",
+        "Min": 1,
+        "Max": 2,
+        "Chance": 0.4
+      },
+      {
+        "Item": "Chocolate Bar",
+        "Min": 1,
+        "Max": 2,
+        "Chance": 0.3
+      }
+    ],
+    "models/legacy/medicallootbox/medicallootbox.vmdl": [
+      {
+        "Item": "Bandage",
+        "Min": 2,
+        "Max": 5,
+        "Chance": 0.8
+      },
+      {
+        "Item": "Small Medkit",
+        "Min": 1,
+        "Max": 2,
+        "Chance": 0.5
+      },
+      {
+        "Item": "Large Medkit",
+        "Min": 1,
+        "Max": 1,
+        "Chance": 0.2
+      },
+      {
+        "Item": "Anti-Radiation Pills",
+        "Min": 1,
+        "Max": 4,
+        "Chance": 0.4
+      }
+    ]
+  }
+}

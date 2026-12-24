@@ -1,0 +1,19 @@
+{
+  "MinSeconds": 600,
+  "MaxSeconds": 1500,
+  "MinMeters": 80,
+  "MaxMeters": 200,
+  "OnlyAtNight": false,
+  "NightFrom": 20,
+  "NightTo": 6,
+  "Sounds": [
+    "sounds/ciglik/ciglik_1.sound",
+    "sounds/ciglik/ciglik_2.sound",
+    "sounds/ciglik/ciglik_3.sound",
+    "sounds/ciglik/ciglik_4.sound",
+    "sounds/ciglik/ciglik_5.sound",
+    "sounds/ciglik/ciglik_6.sound",
+    "sounds/ciglik/ciglik_7.sound",
+    "sounds/ciglik/ciglik_8.sound"
+  ]
+}

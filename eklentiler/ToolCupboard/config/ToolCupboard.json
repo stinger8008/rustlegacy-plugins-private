@@ -1,0 +1,17 @@
+{
+  "RadiusMeters": 25,
+  "BuildingMarginMeters": 15,
+  "NeedsBuilding": true,
+  "Health": 1000,
+  "NoDecay": true,
+  "Cost": {
+    "Wood": 300,
+    "Metal Fragments": 50
+  },
+  "CraftSeconds": 20,
+  "NeedsWorkbench": false,
+  "AlwaysAllowed": [],
+  "Model": "models/toolcupboard/tool_cupboard.vmdl",
+  "FallbackModel": "models/legacy/prop_tool_cabinet/prop_tool_cabinet.vmdl",
+  "Icon": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/toolcupboard/tool_cupboard.png"
+}

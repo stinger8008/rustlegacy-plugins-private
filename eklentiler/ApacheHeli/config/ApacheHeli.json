@@ -1,0 +1,211 @@
+{
+  "Model": "models/apache/ah64.vmdl",
+  "ModelScale": 1,
+  "ModelYaw": -90,
+  "EngineSound": "sounds/apache/ah64_close.sound",
+  "GunSound": "sounds/apache/m230_close.sound",
+  "RocketSound": "sounds/apache/hellfire.sound",
+  "MinMinutes": 120,
+  "MaxMinutes": 240,
+  "MinPlayers": 1,
+  "PatrolMinutes": 20,
+  "BodyHitsM4": 300,
+  "MainRotorHitsM4": 30,
+  "TailRotorHitsM4": 17,
+  "FallbackBulletDamage": 30,
+  "CrashNeedsBothRotors": true,
+  "BulletScale": 1,
+  "MeleeScale": 0.25,
+  "ExplosionScale": 0.35,
+  "MainRotorAboveZ": 115,
+  "TailRotorBehindX": -320,
+  "Speed": 14,
+  "Acceleration": 5,
+  "TurnDegreesPerSecond": 35,
+  "MaxPitch": 12,
+  "MaxRoll": 18,
+  "RollSign": 1,
+  "AutoYaw": false,
+  "PatrolHeight": 40,
+  "FightHeight": 22,
+  "OrbitMeters": 45,
+  "SightMeters": 140,
+  "ForgetSeconds": 30,
+  "WarnSeconds": 15,
+  "FinalWarnSeconds": 6,
+  "WarnMemorySeconds": 60,
+  "WarnSound": "sounds/apache/announce_1.sound",
+  "FinalWarnSound": "sounds/apache/announce_2.sound",
+  "GunDamageOfM4": 0.6,
+  "BurstShots": 12,
+  "BurstPauseSeconds": 3,
+  "GunHitChance": 0.35,
+  "GunMeters": 120,
+  "Rockets": 6,
+  "RocketIntervalSeconds": 25,
+  "RocketDamage": 70,
+  "RocketMeters": 5,
+  "IncendiaryEvery": 3,
+  "FireSeconds": 12,
+  "FireDamage": 8,
+  "CrashDamage": 120,
+  "CrashMeters": 10,
+  "CrateFireSeconds": 120,
+  "WreckFireSeconds": 300,
+  "WreckStayMinutes": 30,
+  "Crates": 2,
+  "CrateSlots": 12,
+  "ItemsPerCrateMin": 3,
+  "ItemsPerCrateMax": 5,
+  "ExtraBlasts": 2,
+  "BlastGapSeconds": 0.35,
+  "FireballParticles": 40,
+  "DebrisScale": 1.5,
+  "DustScale": 1.5,
+  "EffectMeters": 400,
+  "WreckFireMeters": 3,
+  "CrateFireMeters": 0.8,
+  "FireClings": false,
+  "WreckSmokeMeters": 12,
+  "WreckSmokeSeconds": 20,
+  "CrateGapSeconds": 0.25,
+  "WreckHitsPickAxe": 40,
+  "Loot": [
+    {
+      "Item": "M4",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.2
+    },
+    {
+      "Item": "MP5A4",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.3
+    },
+    {
+      "Item": "Bolt Action Rifle",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.2
+    },
+    {
+      "Item": "P250",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.35
+    },
+    {
+      "Item": "Shotgun",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.3
+    },
+    {
+      "Item": "556 Ammo",
+      "Min": 60,
+      "Max": 150,
+      "Chance": 0.7
+    },
+    {
+      "Item": "9mm Ammo",
+      "Min": 60,
+      "Max": 150,
+      "Chance": 0.6
+    },
+    {
+      "Item": "Shotgun Shells",
+      "Min": 16,
+      "Max": 40,
+      "Chance": 0.4
+    },
+    {
+      "Item": "Kevlar Vest",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.25
+    },
+    {
+      "Item": "Kevlar Helmet",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.25
+    },
+    {
+      "Item": "Kevlar Pants",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.25
+    },
+    {
+      "Item": "Kevlar Boots",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.25
+    },
+    {
+      "Item": "Explosive Charge",
+      "Min": 1,
+      "Max": 2,
+      "Chance": 0.12
+    },
+    {
+      "Item": "F1 Grenade",
+      "Min": 1,
+      "Max": 3,
+      "Chance": 0.35
+    },
+    {
+      "Item": "Large Medkit",
+      "Min": 1,
+      "Max": 3,
+      "Chance": 0.5
+    },
+    {
+      "Item": "Holo sight",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.2
+    },
+    {
+      "Item": "Silencer",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.2
+    },
+    {
+      "Item": "Supply Signal",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.1
+    },
+    {
+      "Item": "Low Quality Metal",
+      "Min": 10,
+      "Max": 30,
+      "Chance": 0.5
+    },
+    {
+      "Item": "M4 Blueprint",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.05
+    }
+  ],
+  "Salvage": [
+    {
+      "Item": "Metal Fragments",
+      "Amount": 300
+    },
+    {
+      "Item": "Low Quality Metal",
+      "Amount": 15
+    },
+    {
+      "Item": "Charcoal",
+      "Amount": 150
+    }
+  ],
+  "Icon": "helicopter",
+  "Color": "#ff5a4d"
+}

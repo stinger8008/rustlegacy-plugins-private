@@ -1,0 +1,40 @@
+{
+  "BaseWeapon": "Pipe Shotgun",
+  "ViewModel": "models/rpg7/v_rpg7.vmdl",
+  "WorldModel": "models/rpg7/w_rpg7.vmdl",
+  "RocketModel": "models/rpg7/rocket.vmdl",
+  "LauncherIcon": "",
+  "RocketIcon": "",
+  "ViewOffset": "0,-2,-4",
+  "Sight": "rpg7_gun 6.5,-3.57,5.1",
+  "Muzzle": "rpg7_gun 28,-3.9,2.2",
+  "WorldOffset": "0,0,0",
+  "WorldAngles": "0,90,-90",
+  "DeploySeconds": 2.03,
+  "ReloadSeconds": 4.9,
+  "RecoilDegrees": 6,
+  "RocketSpeed": 90,
+  "RocketRange": 350,
+  "BlastMeters": 7,
+  "HelicopterDamage": 5200,
+  "ApcDamage": 600,
+  "PlayerDamage": 0,
+  "RocketStack": 5,
+  "Craftable": true,
+  "NeedsWorkbench": true,
+  "LauncherCraftSeconds": 60,
+  "RocketCraftSeconds": 20,
+  "LauncherCost": {
+    "Low Quality Metal": 40
+  },
+  "RocketCost": {
+    "Gunpowder": 240,
+    "Metal Fragments": 120
+  },
+  "VehicleDamage": 400,
+  "NeedsBlueprint": true,
+  "BlueprintChance": {
+    "weaponspawnlist": 0.02,
+    "airdrop": 0.2
+  }
+}

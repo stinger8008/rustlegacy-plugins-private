@@ -1,0 +1,67 @@
+{
+  "Default": "en",
+  "AskOnJoin": true,
+  "Turkish": {},
+  "VoteLanguages": [
+    {
+      "Code": "de",
+      "Name": "Deutsch",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/de.png"
+    },
+    {
+      "Code": "ru",
+      "Name": "Русский",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/ru.png"
+    },
+    {
+      "Code": "fr",
+      "Name": "Français",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/fr.png"
+    },
+    {
+      "Code": "es",
+      "Name": "Español",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/es.png"
+    },
+    {
+      "Code": "pl",
+      "Name": "Polski",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/pl.png"
+    },
+    {
+      "Code": "ro",
+      "Name": "Română",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/ro.png"
+    },
+    {
+      "Code": "az",
+      "Name": "Azərbaycanca",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/az.png"
+    },
+    {
+      "Code": "ar",
+      "Name": "العربية",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/sa.png"
+    },
+    {
+      "Code": "uk",
+      "Name": "Українська",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/ua.png"
+    },
+    {
+      "Code": "pt",
+      "Name": "Português",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/pt.png"
+    },
+    {
+      "Code": "it",
+      "Name": "Italiano",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/it.png"
+    },
+    {
+      "Code": "nl",
+      "Name": "Nederlands",
+      "Flag": "https://raw.githubusercontent.com/stinger8008/rustlegacy-icons/main/flags/nl.png"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "Version": 2,
+  "Pieces": [
+    {
+      "Id": "wood_garage",
+      "Base": "Wood Wall",
+      "BaseBlueprint": "",
+      "Title": "Wood Garage Wall",
+      "Description": "A wall with an opening a car drives through. Takes a Garage Door.",
+      "Model": "models/stone/wood_garage.vmdl",
+      "Icon": "ui/stone/wood_garage.png",
+      "Health": 0,
+      "Cost": {
+        "Wood Planks": 5
+      },
+      "CraftSeconds": 20,
+      "Workbench": false,
+      "BlueprintWeight": 1
+    },
+    {
+      "Id": "stone_garage",
+      "Base": "Metal Wall",
+      "BaseBlueprint": "Metal Wall BP",
+      "Title": "Stone Garage Wall",
+      "Description": "A stone wall with an opening a car drives through. Takes a Garage Door.",
+      "Model": "models/stone/stone_garage.vmdl",
+      "Icon": "ui/stone/stone_garage.png",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 50,
+        "Wood Planks": 3,
+        "Metal Fragments": 10
+      },
+      "CraftSeconds": 20,
+      "Workbench": true,
+      "BlueprintWeight": 1
+    },
+    {
+      "Id": "metal_garage",
+      "Base": "Metal Wall",
+      "BaseBlueprint": "Metal Wall BP",
+      "Title": "Metal Garage Wall",
+      "Description": "A metal wall with an opening a car drives through. Takes a Garage Door.",
+      "Model": "models/stone/metal_garage.vmdl",
+      "Icon": "ui/stone/metal_garage.png",
+      "Health": 0,
+      "Cost": {
+        "Low Quality Metal": 4
+      },
+      "CraftSeconds": 20,
+      "Workbench": true,
+      "BlueprintWeight": 1
+    },
+    {
+      "Id": "garage_door",
+      "Base": "Metal Door",
+      "BaseBlueprint": "Metal Doorway BP",
+      "Title": "Garage Door",
+      "Description": "Hold it and click on a garage wall. E opens and closes it.",
+      "Model": "",
+      "Icon": "ui/stone/garage_door.png",
+      "Health": 0,
+      "Cost": {
+        "Metal Fragments": 250,
+        "Low Quality Metal": 1
+      },
+      "CraftSeconds": 40,
+      "Workbench": true,
+      "BlueprintWeight": 0.7
+    }
+  ],
+  "DoorHealth": 1500,
+  "DoorModel": "models/stone/garage_door.vmdl",
+  "DoorGhostModel": "models/stone/garage_door_ghost.vmdl",
+  "MarkerModel": "models/legacy/w_arrow/w_arrow.vmdl",
+  "DoorSeconds": 1.6,
+  "HingeHeight": 123,
+  "CrateBlueprintChance": {
+    "weaponspawnlist": 0.06,
+    "junkspawnlist": 0.02,
+    "airdrop": 0.15
+  },
+  "ZombieBlueprintChance": 0.02,
+  "MutantBlueprintChance": 0.05,
+  "BagSeconds": 300
+}

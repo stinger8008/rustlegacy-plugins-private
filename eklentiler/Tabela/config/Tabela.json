@@ -1,0 +1,77 @@
+{
+  "Signs": [
+    {
+      "Id": "tabela_small",
+      "Name": "Small Sign",
+      "Description": "A plank sign to write on. Hang it on a wall or stand it on the ground, then E: write.",
+      "Tint": "#d9a441",
+      "Cost": {
+        "Wood": 150
+      },
+      "CraftSeconds": 10,
+      "WallModel": "models/tabela/sign_small_wall.vmdl",
+      "PostModel": "models/tabela/sign_small_post.vmdl",
+      "CanvasWidth": 44,
+      "CanvasHeight": 44,
+      "WallFace": 1.5,
+      "PostFace": 0.75,
+      "PostCenter": 60,
+      "Lines": 4,
+      "LetterCm": 14,
+      "Letters": 14
+    },
+    {
+      "Id": "tabela_wide",
+      "Name": "Wide Sign",
+      "Description": "A wide plank sign to write on. Hang it on a wall or stand it on the ground, then E: write.",
+      "Tint": "#e07b39",
+      "Cost": {
+        "Wood": 250,
+        "Metal Fragments": 25
+      },
+      "CraftSeconds": 15,
+      "WallModel": "models/tabela/sign_wide_wall.vmdl",
+      "PostModel": "models/tabela/sign_wide_post.vmdl",
+      "CanvasWidth": 92,
+      "CanvasHeight": 44,
+      "WallFace": 1.5,
+      "PostFace": 0.75,
+      "PostCenter": 60,
+      "Lines": 4,
+      "LetterCm": 14,
+      "Letters": 30
+    }
+  ],
+  "Icon": "Wood Planks",
+  "ViewMeters": 30,
+  "ReachMeters": 4,
+  "MaxSignsPerPlayer": 10,
+  "SignHealth": 300,
+  "Colors": [
+    {
+      "Name": "White",
+      "Hex": "#ffffff"
+    },
+    {
+      "Name": "Black",
+      "Hex": "#141414"
+    },
+    {
+      "Name": "Yellow",
+      "Hex": "#ffe14a"
+    },
+    {
+      "Name": "Red",
+      "Hex": "#ff4a3d"
+    },
+    {
+      "Name": "Green",
+      "Hex": "#6ee05a"
+    },
+    {
+      "Name": "Blue",
+      "Hex": "#5ab4ff"
+    }
+  ],
+  "Style": "text"
+}

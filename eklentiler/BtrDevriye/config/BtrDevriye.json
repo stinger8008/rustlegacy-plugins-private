@@ -1,0 +1,143 @@
+{
+  "Enabled": true,
+  "BodyModel": "models/btr82/btr82_body.vmdl",
+  "TurretModel": "models/btr82/btr82_turret.vmdl",
+  "GunModel": "models/btr82/btr82_gun.vmdl",
+  "WheelModel": "models/btr82/btr82_wheel.vmdl",
+  "ModelScale": 1,
+  "WheelSpinSign": 1,
+  "EngineSound": "sounds/btr82/btr82_engine.sound",
+  "EngineMeters": 150,
+  "CannonSound": "sounds/btr82/btr82_cannon.sound",
+  "MachineGunSound": "sounds/btr82/btr82_pkt.sound",
+  "WarnSound": "sounds/btr82/btr82_warn.sound",
+  "MinPlayers": 1,
+  "RespawnMinutes": 30,
+  "Speed": 3.5,
+  "TurnDegreesPerSecond": 30,
+  "StopSeconds": 8,
+  "WarnMeters": 50,
+  "WarnSeconds": 10,
+  "OnlyArmed": false,
+  "SightMeters": 110,
+  "ForgetSeconds": 30,
+  "HealthHitsM4": 150,
+  "BulletScale": 1,
+  "MeleeScale": 0,
+  "ExplosionScale": 3,
+  "FallbackBulletDamage": 30,
+  "CannonShots": 9,
+  "CannonPauseSeconds": 4,
+  "CannonDamageOfM4": 0.8,
+  "CannonHitChance": 0.08,
+  "CannonMeters": 110,
+  "MachineGunMeters": 45,
+  "MachineGunShots": 14,
+  "MachineGunPauseSeconds": 2.5,
+  "MachineGunDamageOfM4": 0.4,
+  "MachineGunHitChance": 0.12,
+  "TurretDegreesPerSecond": 70,
+  "TracerModel": "models/apache/tracer.vmdl",
+  "TracerScale": 1.2,
+  "Escorts": 0,
+  "EscortName": "BTR Soldier",
+  "EscortHealth": 150,
+  "EscortAccuracy": 0.45,
+  "EscortRange": 40,
+  "EscortRespawnMinutes": 5,
+  "EscortKit": {
+    "Kevlar Helmet": 1,
+    "Kevlar Vest": 1,
+    "Kevlar Pants": 1,
+    "M4": 1,
+    "556 Ammo": 180
+  },
+  "Crates": 2,
+  "CrateSlots": 12,
+  "ItemsPerCrateMin": 2,
+  "ItemsPerCrateMax": 4,
+  "ExtraBlasts": 2,
+  "BlastGapSeconds": 0.35,
+  "FireballParticles": 40,
+  "DebrisScale": 1.5,
+  "DustScale": 1.5,
+  "EffectMeters": 400,
+  "WreckFireMeters": 2.5,
+  "CrateFireMeters": 0.8,
+  "FireClings": false,
+  "WreckSmokeMeters": 10,
+  "WreckSmokeSeconds": 20,
+  "CrateGapSeconds": 0.25,
+  "WreckMinutes": 10,
+  "Loot": [
+    {
+      "Item": "M4",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.08
+    },
+    {
+      "Item": "MP5A4",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.15
+    },
+    {
+      "Item": "P250",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.3
+    },
+    {
+      "Item": "556 Ammo",
+      "Min": 60,
+      "Max": 150,
+      "Chance": 0.7
+    },
+    {
+      "Item": "9mm Ammo",
+      "Min": 60,
+      "Max": 150,
+      "Chance": 0.6
+    },
+    {
+      "Item": "Kevlar Vest",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.12
+    },
+    {
+      "Item": "Kevlar Helmet",
+      "Min": 1,
+      "Max": 1,
+      "Chance": 0.12
+    },
+    {
+      "Item": "Explosive Charge",
+      "Min": 1,
+      "Max": 2,
+      "Chance": 0.05
+    },
+    {
+      "Item": "F1 Grenade",
+      "Min": 1,
+      "Max": 3,
+      "Chance": 0.35
+    },
+    {
+      "Item": "Large Medkit",
+      "Min": 1,
+      "Max": 2,
+      "Chance": 0.5
+    },
+    {
+      "Item": "Low Quality Metal",
+      "Min": 10,
+      "Max": 30,
+      "Chance": 0.6
+    }
+  ],
+  "Route": [],
+  "Icon": "local_shipping",
+  "Color": "#c9a227"
+}

@@ -1,0 +1,198 @@
+{
+  "Version": 3,
+  "KnownByDefault": true,
+  "Workbench": false,
+  "CrateBlueprintChance": {
+    "weaponspawnlist": 0.12,
+    "junkspawnlist": 0.04,
+    "ammospawnlist": 0.03,
+    "medicalspawnlist": 0.02,
+    "airdrop": 0.25
+  },
+  "ZombieBlueprintChance": 0.05,
+  "MutantBlueprintChance": 0.1,
+  "ZombiePieceChance": 0.1,
+  "ZombiePieces": [
+    { "Id": "stone_wall", "Weight": 30, "Max": 2 },
+    { "Id": "stone_pillar", "Weight": 25, "Max": 2 },
+    { "Id": "stone_doorway", "Weight": 12, "Max": 1 },
+    { "Id": "stone_window", "Weight": 10, "Max": 1 },
+    { "Id": "stone_ceiling", "Weight": 8, "Max": 1 },
+    { "Id": "stone_foundation", "Weight": 6, "Max": 1 },
+    { "Id": "stone_stairs", "Weight": 5, "Max": 1 },
+    { "Id": "stone_ramp", "Weight": 4, "Max": 1 }
+  ],
+  "BagSeconds": 300,
+  "Pieces": [
+    {
+      "Id": "stone_foundation",
+      "Base": "Metal Foundation",
+      "BaseBlueprint": "Metal Foundation BP",
+      "Title": "Stone Foundation",
+      "Description": "Stone blocks and a flagstone floor.",
+      "Model": "models/stone/stone_foundation.vmdl",
+      "Icon": "ui/stone/stone_foundation.png",
+      "Tint": "",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 80,
+        "Wood Planks": 4,
+        "Metal Fragments": 16
+      },
+      "CraftSeconds": 60,
+      "BlueprintWeight": 1,
+      "Stats": {}
+    },
+    {
+      "Id": "stone_pillar",
+      "Base": "Metal Pillar",
+      "BaseBlueprint": "Metal Pillar BP",
+      "Title": "Stone Pillar",
+      "Description": "A column of cut stone.",
+      "Model": "models/stone/stone_pillar.vmdl",
+      "Icon": "ui/stone/stone_pillar.png",
+      "Tint": "",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 20,
+        "Wood Planks": 1,
+        "Metal Fragments": 4
+      },
+      "CraftSeconds": 5,
+      "BlueprintWeight": 1,
+      "Stats": {}
+    },
+    {
+      "Id": "stone_wall",
+      "Base": "Metal Wall",
+      "BaseBlueprint": "Metal Wall BP",
+      "Title": "Stone Wall",
+      "Description": "Rough stone laid in mortar. 3 Explosive Charges bring it down.",
+      "Model": "models/stone/stone_wall.vmdl",
+      "Icon": "ui/stone/stone_wall.png",
+      "Tint": "",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 40,
+        "Wood Planks": 2,
+        "Metal Fragments": 8
+      },
+      "CraftSeconds": 20,
+      "BlueprintWeight": 1.2,
+      "Stats": {}
+    },
+    {
+      "Id": "stone_doorway",
+      "Base": "Metal Doorway",
+      "BaseBlueprint": "Metal Doorway BP",
+      "Title": "Stone Doorway",
+      "Description": "A stone wall with a door frame. 3 Explosive Charges bring it down.",
+      "Model": "models/stone/stone_doorway.vmdl",
+      "Icon": "ui/stone/stone_doorway.png",
+      "Tint": "",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 40,
+        "Wood Planks": 2,
+        "Metal Fragments": 8
+      },
+      "CraftSeconds": 10,
+      "BlueprintWeight": 1,
+      "Stats": {}
+    },
+    {
+      "Id": "stone_window",
+      "Base": "Metal Window",
+      "BaseBlueprint": "Metal Window BP",
+      "Title": "Stone Window",
+      "Description": "A stone wall with a window. 3 Explosive Charges bring it down.",
+      "Model": "models/stone/stone_window.vmdl",
+      "Icon": "ui/stone/stone_window.png",
+      "Tint": "",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 40,
+        "Wood Planks": 2,
+        "Metal Fragments": 8
+      },
+      "CraftSeconds": 20,
+      "BlueprintWeight": 0.8,
+      "Stats": {}
+    },
+    {
+      "Id": "stone_ceiling",
+      "Base": "Metal Ceiling",
+      "BaseBlueprint": "Metal Ceiling BP",
+      "Title": "Stone Ceiling",
+      "Description": "Flagstones laid over the pillars.",
+      "Model": "models/stone/stone_ceiling.vmdl",
+      "Icon": "ui/stone/stone_ceiling.png",
+      "Tint": "",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 60,
+        "Wood Planks": 3,
+        "Metal Fragments": 12
+      },
+      "CraftSeconds": 60,
+      "BlueprintWeight": 1,
+      "Stats": {}
+    },
+    {
+      "Id": "stone_stairs",
+      "Base": "Metal Stairs",
+      "BaseBlueprint": "Metal Stairs BP",
+      "Title": "Stone Stairs",
+      "Description": "Two flights of stone steps.",
+      "Model": "models/stone/stone_stairs.vmdl",
+      "Icon": "ui/stone/stone_stairs.png",
+      "Tint": "",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 50,
+        "Wood Planks": 3,
+        "Metal Fragments": 10
+      },
+      "CraftSeconds": 20,
+      "BlueprintWeight": 0.7,
+      "Stats": {}
+    },
+    {
+      "Id": "stone_ramp",
+      "Base": "Metal Ramp",
+      "BaseBlueprint": "Metal Ramp BP",
+      "Title": "Stone Ramp",
+      "Description": "A paved stone slope.",
+      "Model": "models/stone/stone_ramp.vmdl",
+      "Icon": "ui/stone/stone_ramp.png",
+      "Tint": "",
+      "Health": 1500,
+      "Cost": {
+        "Stones": 50,
+        "Wood Planks": 3,
+        "Metal Fragments": 10
+      },
+      "CraftSeconds": 15,
+      "BlueprintWeight": 0.7,
+      "Stats": {}
+    },
+    {
+      "Id": "reinforced_metal_door",
+      "Base": "Metal Door",
+      "BaseBlueprint": "Metal Doorway BP",
+      "Title": "Reinforced Metal Door",
+      "Description": "Riveted steel plates over a metal door. 3 Explosive Charges open it.",
+      "Model": "",
+      "Icon": "",
+      "Tint": "#7d8a99",
+      "Health": 1500,
+      "Cost": {
+        "Metal Fragments": 300,
+        "Low Quality Metal": 2
+      },
+      "CraftSeconds": 45,
+      "BlueprintWeight": 0.5,
+      "Stats": {}
+    }
+  ]
+}

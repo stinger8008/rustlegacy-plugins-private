@@ -1,0 +1,149 @@
+{
+  "AdminOnly": false,
+  "ForwardCm": 3,
+  "LeftCm": 0,
+  "UpCm": -156.5,
+  "HideHairWith": [
+    "Helmet"
+  ],
+  "HideBeardWith": [
+    "Kevlar Helmet",
+    "Rad Suit Helmet"
+  ],
+  "Hair": [
+    {
+      "Id": "kazitma",
+      "Name": "Buzz Cut"
+    },
+    {
+      "Id": "klasik",
+      "Name": "Classic Short"
+    },
+    {
+      "Id": "yandan",
+      "Name": "Side Part"
+    },
+    {
+      "Id": "geriye",
+      "Name": "Slicked Back"
+    },
+    {
+      "Id": "daginik",
+      "Name": "Messy"
+    },
+    {
+      "Id": "kivircik",
+      "Name": "Curly"
+    },
+    {
+      "Id": "kakul",
+      "Name": "Bangs"
+    },
+    {
+      "Id": "mohikan",
+      "Name": "Mohawk"
+    },
+    {
+      "Id": "topuz",
+      "Name": "Bun"
+    },
+    {
+      "Id": "uzun",
+      "Name": "Long"
+    }
+  ],
+  "Beard": [
+    {
+      "Id": "kirli",
+      "Name": "Stubble"
+    },
+    {
+      "Id": "gur",
+      "Name": "Full Beard"
+    },
+    {
+      "Id": "cene",
+      "Name": "Chin Beard"
+    },
+    {
+      "Id": "favori",
+      "Name": "Sideburns"
+    },
+    {
+      "Id": "keci",
+      "Name": "Goatee"
+    },
+    {
+      "Id": "sivri",
+      "Name": "Pointed Beard"
+    },
+    {
+      "Id": "ince",
+      "Name": "Thin Line"
+    },
+    {
+      "Id": "nal",
+      "Name": "Horseshoe Mustache"
+    },
+    {
+      "Id": "halka",
+      "Name": "Circle Beard"
+    },
+    {
+      "Id": "biyik",
+      "Name": "Mustache"
+    }
+  ],
+  "Colors": [
+    {
+      "Id": "siyah",
+      "Name": "Black",
+      "Hex": "#1e1b19"
+    },
+    {
+      "Id": "koyu",
+      "Name": "Dark Brown",
+      "Hex": "#3d2b1f"
+    },
+    {
+      "Id": "kahve",
+      "Name": "Brown",
+      "Hex": "#6b4a2f"
+    },
+    {
+      "Id": "kumral",
+      "Name": "Light Brown",
+      "Hex": "#9c7a52"
+    },
+    {
+      "Id": "sari",
+      "Name": "Blonde",
+      "Hex": "#dcbc7e"
+    },
+    {
+      "Id": "kizil",
+      "Name": "Red",
+      "Hex": "#a9472a"
+    },
+    {
+      "Id": "gri",
+      "Name": "Gray",
+      "Hex": "#9c9c9c"
+    },
+    {
+      "Id": "beyaz",
+      "Name": "White",
+      "Hex": "#ece8e0"
+    },
+    {
+      "Id": "mavi",
+      "Name": "Blue",
+      "Hex": "#2f62c0"
+    },
+    {
+      "Id": "pembe",
+      "Name": "Pink",
+      "Hex": "#d86aa8"
+    }
+  ]
+}
