@@ -13,4 +13,4 @@ An RPG-7 with its own model, animations and a real rocket. The rocket is armour-
 Put `RoketAtar.cs` in the server's `plugins/` folder and add the line `RoketAtar` to `enabled.txt`. Settings are in `config/RoketAtar.json`. If you do not copy it, the defaults are written on the first start.
 
 ## Models and sounds
-Not in this repo: `models/rpg7/*`, `sounds/rpg7/*`. Sources: [CREDITS.md](../../CREDITS.md).
+`models/rpg7/*`, `sounds/rpg7/*`. They are in the [Workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3858366662). Sources: [CREDITS.md](../../CREDITS.md).

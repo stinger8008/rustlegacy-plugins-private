@@ -4,17 +4,15 @@ Source code of the plugins written for a Rust Legacy server on s&box. This repo 
 
 | | |
 | --- | --- |
-| ![Apache](images/apache.jpg) | ![Zombie](images/zombie.jpg) |
-| ![Stone building](images/stone.jpg) | ![Road wreck](images/wreck.jpg) |
-| ![BTR](images/btr.jpg) | ![Vehicle Workbench](images/vehicle_workbench.jpg) |
+| ![Apache](images/apache_flying.jpg) | ![BTR patrol](images/btr_road.jpg) |
+| ![Zombies](images/zombies_town.jpg) | ![Stone house](images/stone_house.jpg) |
+| ![Vehicle Workbench in a garage](images/garage_inside.jpg) | ![Barber](images/barber_characters.jpg) |
+| ![Radiation zone with placed buildings](images/rad_zone.jpg) | ![Road wreck with a loot crate](images/road_wreck.jpg) |
 
-The models, sounds and textures are **not** here, only pictures of them. Some are other people's work, and some may not be redistributed. Where they come from and their permissions: [CREDITS.md](CREDITS.md).
+## Models, materials, props and sounds
+Everything is in the Workshop addon: **[Rust Legacy Apache](https://steamcommunity.com/sharedfiles/filedetails/?id=3858366662)**
 
-## Install
-1. Put the `.cs` file of the plugin you want in `data/redfive/rustlegacy/plugins/`.
-2. If it has a `config/` folder, put its `.json` file in `plugins/config/`.
-3. Add the plugin's name to `plugins/enabled.txt`. Example: [enabled.example.txt](enabled.example.txt).
-4. The server picks up the change by itself. In the console, `rl_plugins` shows the state and `rl_plugins_reload` restarts them.
+This repo holds the code only. Where each model comes from: [CREDITS.md](CREDITS.md).
 
 ## Model paths
 The code looks for models at `models/...` and `sounds/...`. To use your own, put them at the same path or change the path in the plugin's settings. For some plugins, such as ZombieHorde and Barber, the animation names and bones must match too.

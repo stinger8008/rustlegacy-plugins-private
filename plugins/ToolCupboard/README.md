@@ -16,7 +16,7 @@ Protects the base it stands in: only its owner and the players they add can buil
 Put `ToolCupboard.cs` in the server's `plugins/` folder and add the line `ToolCupboard` to `enabled.txt`. Settings are in `config/ToolCupboard.json`. If you do not copy it, the defaults are written on the first start.
 
 ## Models and sounds
-Not in this repo: `models/toolcupboard/*` (without it, the game's own cabinet shows). Sources: [CREDITS.md](../../CREDITS.md).
+`models/toolcupboard/*` (without it, the game's own cabinet shows). They are in the [Workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3858366662). Sources: [CREDITS.md](../../CREDITS.md).
 
 ## Notes
 Other plugins ask it before they place something: `CallPlugin( "ToolCupboard", "blocked", steamId, x, y )`.

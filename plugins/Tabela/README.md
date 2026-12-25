@@ -14,7 +14,7 @@ Players craft wooden signs, hang them on a wall or stand them on the ground, and
 Put `Tabela.cs` in the server's `plugins/` folder and add the line `Tabela` to `enabled.txt`. Settings are in `config/Tabela.json`. If you do not copy it, the defaults are written on the first start.
 
 ## Models and sounds
-Not in this repo: `models/tabela/*`. Sources: [CREDITS.md](../../CREDITS.md).
+`models/tabela/*`. They are in the [Workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3858366662). Sources: [CREDITS.md](../../CREDITS.md).
 
 ## Notes
 `generator/mesh.py` makes the models.

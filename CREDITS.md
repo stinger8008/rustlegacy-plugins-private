@@ -1,8 +1,5 @@
 # Credits and sources
 
-Some of the models on this server are other people's work. Thank you to all of them. This file is a thank-you, not a permission to use them.
-The Steam pages were checked on 25 December 2026.
-
 ## Models from elsewhere
 
 ### Hair (`models/barber`)
@@ -55,10 +52,10 @@ Taken from a Garry's Mod folder. Which addons they came from was not recorded. T
 
 ### Decor (`models/dekor`)
 Patchwork rug, bear hide, wolf hide, barrel chair, gas mask, skull with a helmet, skull on a stake.
-- **Author, link, permission:** Unknown. They came as ready-made packs (`rust_esya_paketi.zip`, `hali_model.zip`).
+- **Author:** stinger
 
 ## Models made for this project
-Made with our own scripts, no outside models used:
+**Author:** stinger. Made with our own scripts, no outside models used:
 - Stone building pieces, garage walls and the garage door (`models/stone`)
 - Signs (`models/tabela`), with the game's own materials
 - Tool Cupboard (`models/toolcupboard`)
@@ -67,4 +64,4 @@ Made with our own scripts, no outside models used:
 ## Other sounds
 - **Zombie sounds:** [VJ] GMod of the Dead Reanimated, Darkborn: https://steamcommunity.com/sharedfiles/filedetails/?id=1992782487. ⚠️ The page says "Copyright, All rights reserved".
 - **Screams:** The file names mention freesound_community, universfield, haruudu and jusatti890. The source of two files (`erkekpsikoz2`, `psikozkadin2`) is unknown.
-- **Apache and BTR announcements:** Unknown.
+- **Apache and BTR announcements:** ElevenLabs

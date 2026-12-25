@@ -2,6 +2,12 @@
 
 Puts wrecked cars at random along the road, some with a crate beside them. Admins can also place buildings for good.
 
+![A Kamaz wreck and its loot crate](../../images/road_wreck.jpg)
+*A Kamaz wreck and its loot crate*
+
+![Placed buildings around a radiation zone](../../images/rad_zone.jpg)
+*Placed buildings around a radiation zone*
+
 ![A wreck and its crate in game](../../images/wreck.jpg)
 *A wreck and its crate in game*
 
@@ -22,4 +28,4 @@ Puts wrecked cars at random along the road, some with a crate beside them. Admin
 Put `EnkazYol.cs` in the server's `plugins/` folder and add the line `EnkazYol` to `enabled.txt`. Settings are in `config/EnkazYol.json`. If you do not copy it, the defaults are written on the first start.
 
 ## Models and sounds
-Not in this repo: `models/gmprop/*`. Sources: [CREDITS.md](../../CREDITS.md).
+`models/gmprop/*`. They are in the [Workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3858366662). Sources: [CREDITS.md](../../CREDITS.md).

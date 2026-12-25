@@ -2,6 +2,9 @@
 
 A stone tier between wood and metal: foundation, pillar, wall, doorway, window, ceiling, stairs, ramp, and a reinforced metal door. Zombie sacks sometimes hold a ready piece too.
 
+![A two-floor stone house](../../images/stone_house.jpg)
+*A two-floor stone house*
+
 ![In game](../../images/stone.jpg)
 *In game*
 
@@ -19,7 +22,7 @@ A stone tier between wood and metal: foundation, pillar, wall, doorway, window, 
 Put `StoneBuild.cs` in the server's `plugins/` folder and add the line `StoneBuild` to `enabled.txt`. Settings are in `config/StoneBuild.json`. If you do not copy it, the defaults are written on the first start.
 
 ## Models and sounds
-Not in this repo: `models/stone/*`. Sources: [CREDITS.md](../../CREDITS.md).
+`models/stone/*`. They are in the [Workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3858366662). Sources: [CREDITS.md](../../CREDITS.md).
 
 ## Notes
 `generator/` makes the meshes and the stone textures from scratch:
