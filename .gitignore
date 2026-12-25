@@ -1,4 +1,4 @@
-# Modeller, sesler, dokular, paketler (üçüncü taraf içerik yüklenmez)
+# Models, sounds, textures, packages (third-party content is not uploaded)
 *.obj
 *.mtl
 *.fbx
@@ -22,13 +22,15 @@
 *.jpeg
 *.tga
 *.psd
+# ...except the README pictures
+!images/*.jpg
 *.zip
 *.tgz
 *.tar.gz
 *.rar
 *.7z
 
-# Yedekler ve geçici dosyalar
+# Backups and temporary files
 *.before_*
 *.yedek*
 *yedek_*/
@@ -41,7 +43,7 @@ logs/
 __pycache__/
 *.pyc
 
-# Gizli bilgiler ve sunucunun kendi kayıtları
+# Secrets and the server's own records
 .env*
 *.key
 *.pem
